@@ -30,3 +30,16 @@ def assign_stats():
     }
 
     return stats
+
+
+def generate_race():
+    races = [
+        "Человек",
+        "Эльф",
+        "Дварф",
+        "Полурослик",
+        "Орк",
+        "Гном"
+    ]
+
+    return random.choice(races)
