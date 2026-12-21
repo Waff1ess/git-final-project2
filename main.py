@@ -14,3 +14,7 @@ def generate_name():
     ]
 
     return random.choice(names)
+
+
+def roll_dice(sides):
+    return random.randint(1, sides)
