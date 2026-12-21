@@ -83,3 +83,27 @@ def generate_backstory():
     ]
 
     return f"{random.choice(beginnings)} {random.choice(endings)}"
+
+def format_character_card(name, race, char_class, stats, backstory):
+    card = f"""
+       СЛУЧАЙНЫЙ ПЕРСОНАЖ
+
+Имя: {name}
+Раса: {race}
+Класс: {char_class}
+
+ХАРАКТЕРИСТИКИ:
+"""
+
+    for stat, value in stats.items():
+        modifier = calculate_modifier(value)
+
+        card += f"{stat}: {value} ({modifier:+d})\n"
+
+    card += f"""
+ПРЕДЫСТОРИЯ:
+{backstory}
+
+"""
+
+    return card
