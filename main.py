@@ -43,3 +43,17 @@ def generate_race():
     ]
 
     return random.choice(races)
+
+
+def generate_class():
+    classes = [
+        "Воин",
+        "Маг",
+        "Плут",
+        "Жрец",
+        "Паладин",
+        "Бард",
+        "Варвар"
+    ]
+
+    return random.choice(classes) 
