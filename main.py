@@ -18,3 +18,15 @@ def generate_name():
 
 def roll_dice(sides):
     return random.randint(1, sides)
+
+def assign_stats():
+    stats = {
+        "Сила": roll_dice(6) + roll_dice(6) + roll_dice(6),
+        "Ловкость": roll_dice(6) + roll_dice(6) + roll_dice(6),
+        "Телосложение": roll_dice(6) + roll_dice(6) + roll_dice(6),
+        "Интеллект": roll_dice(6) + roll_dice(6) + roll_dice(6),
+        "Мудрость": roll_dice(6) + roll_dice(6) + roll_dice(6),
+        "Харизма": roll_dice(6) + roll_dice(6) + roll_dice(6)
+    }
+
+    return stats
