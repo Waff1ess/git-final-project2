@@ -107,3 +107,25 @@ def format_character_card(name, race, char_class, stats, backstory):
 """
 
     return card
+
+
+def main():
+    name = generate_name()
+    race = generate_race()
+    char_class = generate_class()
+    stats = assign_stats()
+    backstory = generate_backstory()
+
+    character = format_character_card(
+        name,
+        race,
+        char_class,
+        stats,
+        backstory
+    )
+
+    print(character)
+
+
+if __name__ == "__main__":
+    main()
